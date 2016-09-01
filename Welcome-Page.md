@@ -1,5 +1,5 @@
-### Welcome to the TheLazarusPit wiki!
+# Map Merger
 
 ***
 
-## This Wiki will host a variety of guides to help you code, as well as our coding standards.
+### How To Use Map Merger
